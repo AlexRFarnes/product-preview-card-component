@@ -1,0 +1,61 @@
+/**********************
+ * Variables
+ **********************/
+
+:root {
+  /* Colors */
+
+  --green-500: hsl(158, 36%, 37%);
+  --green-700: hsl(158, 42%, 18%);
+  --black: hsl(212, 21%, 14%);
+  --grey: hsl(228, 12%, 48%);
+  --cream: hsl(30, 38%, 92%);
+  --white: hsl(0, 0%, 100%);
+
+  /* Fonts */
+
+  --ff-heading: "Fraunces", serif;
+  --ff-body: "Montserrat", sans-serif;
+  --fw-regular: 500;
+  --fw-bold: 700;
+
+  /* Spacing */
+
+  --sp-500: calc(40 / 16 * 1rem);
+  --sp-400: calc(32 / 16 * 1rem);
+  --sp-300: calc(24 / 16 * 1rem);
+  --sp-200: calc(16 / 16 * 1rem);
+  --sp-100: calc(8 / 16 * 1rem);
+  --sp-50: calc(4 / 16 * 1rem);
+}
+
+/**********************
+ * Reset
+ **********************/
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+img {
+  max-inline-size: 100%;
+  display: block;
+}
+
+/**********************
+ * Base
+ **********************/
+body {
+  font-family: var(--ff-body);
+  font-weight: var(--fw-regular);
+  line-height: 1.5;
+  min-block-size: 100vh;
+  background: var(--cream);
+  color: var(--black);
+}
